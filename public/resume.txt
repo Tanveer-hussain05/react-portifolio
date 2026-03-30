@@ -1,0 +1,99 @@
+Tanveer Hussain - FULL STACK WEB DEVELOPER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📧 Email: your.email@example.com
+🔗 GitHub: github.com/yourprofile
+💼 LinkedIn: linkedin.com/in/yourprofile
+🌐 Portfolio: yourportfolio.com
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PROFESSIONAL SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Full-stack web developer with 2+ years of experience building responsive, 
+scalable web applications. Specialized in React, Node.js, and modern web 
+technologies. Passionate about clean code, user experience, and continuous learning.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TECHNICAL SKILLS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Frontend Development:
+  • React, Vue.js, Next.js
+  • Tailwind CSS, Bootstrap, Material UI
+  • HTML5, CSS3, JavaScript (ES6+)
+  • Responsive Design, SEO Optimization
+
+Backend Development:
+  • Node.js, Express.js
+  • MongoDB, PostgreSQL, MySQL
+  • RESTful APIs, GraphQL
+  • Authentication & Authorization
+
+Tools & Platforms:
+  • Git/GitHub, npm, Webpack, Vite
+  • Docker, AWS, Firebase
+  • CI/CD Pipelines
+  • VS Code, Terminal
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FEATURED PROJECTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Full-Stack E-Commerce Platform
+   • Built with React, Node.js, MongoDB
+   • Features: Product catalog, shopping cart, payment integration
+   • Responsive design optimized for mobile and desktop
+
+2. Real-Time Chat Application
+   • WebSocket implementation for live messaging
+   • User authentication and profile management
+   • Tech: React, Express, Socket.io, PostgreSQL
+
+3. Project Management Dashboard
+   • Interactive task management system
+   • Real-time collaboration features
+   • Tech: Next.js, Tailwind CSS, Firebase
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PROFESSIONAL EXPERIENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Senior Frontend Developer | TechCorp Inc.
+[Dates] – Present
+  • Led development of customer-facing applications
+  • Mentored junior developers and conducted code reviews
+  • Optimized application performance improving load times by 40%
+
+Full Stack Developer | StartupXYZ
+[Dates] – [Dates]
+  • Developed and deployed full-stack web applications
+  • Implemented responsive UI designs
+  • Collaborated with design and product teams
+
+Junior Web Developer | FreelanceWork
+[Dates] – [Dates]
+  • Built custom websites for small businesses
+  • Maintained and updated client applications
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+EDUCATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Bachelor of Science in Computer Science
+University Name - [Year Graduated]
+
+Certifications:
+  • Responsive Web Design Certificate
+  • Full Stack JavaScript Developer
+  • AWS Solutions Architect
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Note: Please replace the resume.txt with an actual resume.pdf file in the public folder
+to enable proper PDF downloads. Update your details and customize as needed.
